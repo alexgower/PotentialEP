@@ -7,7 +7,7 @@
 PotentialEP runs the 50M-parameter [Energy Matching](https://arxiv.org/abs/2504.10612) potential as a
 predictive-coding network (PCN). Sampling uses the network's relaxation fixed point instead of a backward
 pass, and training uses equilibrium propagation (EP) with a linearised nudge, or an implicit-function (IFT)
-rule, instead of backpropagation. Trained entirely by EP, the model reaches 3.64 FID on unconditional
+rule, instead of backpropagation. Trained entirely by EP, the model reaches 3.33 FID on unconditional
 CIFAR-10, against 3.54 for the same network trained by backprop.
 
 ## Results
@@ -18,7 +18,7 @@ Unconditional CIFAR-10, 50k samples, EMA weights, after the contrastive phase.
 |---|---|---|---|---|
 | Energy Matching (our replication) | backprop | 50M | 3.54 | 3.25 |
 | PotentialEP | IFT | 50M | 3.64 | 3.25 |
-| PotentialEP | EP | 50M | 3.64 | 3.25 |
+| PotentialEP | EP | 50M | 3.33 | 3.25 |
 | Energy Matching, norm- and attention-free | backprop | 78M | 3.51 | 5.0 |
 
 The evaluation logs behind every number are in
